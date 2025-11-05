@@ -1,0 +1,216 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f8f9fa;
+    color: #0f84dd;
+    line-height: 1.6;
+}
+
+/* --- HEADER --- */
+header {
+    background: #00aaff;
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+header h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #3b5fff;
+}
+
+/* --- HERO --- */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background:url("images/images.jpeg") center/cover no-repeat;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #0f84dd;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #31adf0;
+    color: whitesmoke;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.btn:hover {
+    background: #4537e0;
+    color: #eceef0;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* --- SECTION CHUNG --- */
+section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    color:#1187e7;
+}
+
+section h2 {
+    text-align: center;
+    color: rgb(5, 161, 245);
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* --- ABOUT --- */
+#about p {
+    text-align: justify;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* --- DỊCH VỤ --- */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.service {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+}
+
+.service img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.service h3 {
+    color: #0077cc;
+    margin-bottom: 10px;
+}
+
+/* --- CHĂM SÓC --- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #e9f7ff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #0077cc;
+    margin-bottom: 10px;
+}
+
+/* --- FORM LIÊN HỆ --- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 50px;
+    border: 1px solid #ccc;
+}
+
+button.btn {
+    border: none;
+    cursor: pointer;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+    font-size: 15px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .nav-container {
+    flex-direction: column;
+}
+
+    nav a {
+    margin: 10px 5px;
+}
+
+.hero h2 {
+    font-size: 28px;
+}
+
+.hero p {
+    font-size: 16px;
+}
+}
