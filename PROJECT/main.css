@@ -1,4 +1,4 @@
-/* Reset cơ bản */
+
 * {
     margin: 0;
     padding: 0;
@@ -7,154 +7,199 @@
 }
 
 body {
-    background: #f8f9fa;
-    color: #0f84dd;
-    line-height: 1.6;
+    background: white;
 }
 
-/* --- HEADER --- */
+
 header {
-    background: #00aaff;
-    color: white;
-    padding: 20px 0;
+    color: rgb(255, 254, 254);
+    padding: 15px 0;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
     position: sticky;
+    background: #1187e7;
     top: 0;
-    z-index: 10;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
 }
 
 .nav-container {
-    max-width: 1100px;
-    margin: auto;
+    width: 90%;
+    margin: 0 auto;
     display: flex;
     justify-content: space-between;
+    gap: 20px;
     align-items: center;
-    padding: 0 20px;
 }
 
-header h1 {
+.nav-container h1 {
     font-size: 26px;
     font-weight: bold;
+    letter-spacing: 1px;
 }
 
-nav a {
-    color: white;
-    margin-left: 20px;
+.nav {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    margin: 0;
+}
+.nav li {
+    margin: 0;
+}
+
+.nav a {
+    color: #333;
     text-decoration: none;
-    font-weight: 500;
-    transition: all 0.3s ease;
+    transition: 0.3s;
+    border-radius: 10px;
+    padding: 10px 20px;
 }
 
 nav a:hover {
-    text-decoration: underline;
-    color: #3b5fff;
+    text-decoration: none;
+    color: whitesmoke;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(-3px);
+    border: 1px solid #388E3C;
 }
 
-/* --- HERO --- */
+
 .hero {
     text-align: center;
-    padding: 80px 20px;
-    background:url("images/images.jpeg") center/cover no-repeat;
+    background: linear-gradient(rgba(0, 183, 255, 0.3), rgba(0, 183, 255, 0.3)), 
+    url("images/images.jpeg") center/cover no-repeat;
+    padding: 100px 20px;
     color: white;
 }
 
 .hero h2 {
-    font-size: 36px;
+    font-size: 40px;
     margin-bottom: 15px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
 
 .hero p {
-    font-size: 18px;
-    margin-bottom: 10px;
-    color: #0f84dd;
+    font-size: 20px;
+    margin-bottom: 20px;
 }
 
 .btn {
-    display: inline-block;
-    padding: 10px 20px;
-    background: #31adf0;
+    background-color: #ffb703;
+    font-size: 16px;
     color: whitesmoke;
-    border-radius: 50px;
-    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    display: inline-block;
     text-decoration: none;
-    transition: 0.4s;
+    transition: 0.3s;
+    cursor: pointer;
 }
 
 .btn:hover {
-    background: #4537e0;
-    color: #eceef0;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    background-color: #ff9f1c;
+    transform: scale(1.05);
 }
 
-/* --- SECTION CHUNG --- */
-section {
-    max-width: 1100px;
-    margin: 50px auto;
-    padding: 20px;
-    background: white;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-    color:#1187e7;
-}
 
-section h2 {
+#about {
     text-align: center;
-    color: rgb(5, 161, 245);
+    padding: 80px 20px;
+    background-color: #f5f9ff;
+}
+
+#about h2 {
+    font-size: 32px;
     margin-bottom: 20px;
-    font-size: 28px;
+    color: #0077b6;
 }
 
-/* --- ABOUT --- */
 #about p {
+    max-width: 800px;
+    margin: 0 auto;
     text-align: justify;
-    line-height: 1.8;
-    font-size: 17px;
+    line-height: 1.7;
+    font-size: 18px;
+    color: #333;
 }
 
-/* --- DỊCH VỤ --- */
+
+#services {
+    padding: 80px 20px;
+    background-color: whitesmoke;
+    text-align: center;
+}
+
+#services h2 {
+    color: #0077b6;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
 .services {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 25px;
-    margin-top: 20px;
+    width: 90%;
+    margin: 0 auto;
 }
 
 .service {
-    background: #f9f9f9;
-    padding: 15px;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    background-color: #f5f9ff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
     transition: 0.3s;
 }
 
 .service:hover {
     transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
 
 .service img {
     width: 100%;
     border-radius: 10px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
 .service h3 {
-    color: #0077cc;
+    color: #00b48d;
     margin-bottom: 10px;
 }
 
-/* --- CHĂM SÓC --- */
+.service p {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+
+#care { 
+    background-color: #f5f9ff;
+    padding: 80px 20px;
+}
+
+#care h2 {
+    text-align: center;
+    color: #0077b6;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
+    width: 90%;
+    margin: 0 auto;
 }
 
 .card {
     background: #e9f7ff;
-    border-radius: 10px;
-    padding: 15px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
 }
 
 .card h3 {
@@ -162,48 +207,77 @@ section h2 {
     margin-bottom: 10px;
 }
 
-/* --- FORM LIÊN HỆ --- */
+.card ul {
+    margin-left: 20px;
+    line-height: 1.6;
+    color: #333;
+    list-style-type: disc;
+}
+
+
+#contact {
+    padding: 80px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #0077b6;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
 form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    text-align: left;
     max-width: 500px;
     margin: 0 auto;
 }
 
-label {
+form label {
+    display: block;
+    margin-top: 15px;
     font-weight: bold;
+    color: #333;
 }
 
-input, select {
+form input, form select {
+    width: 100%;
     padding: 10px;
-    border-radius: 50px;
+    border-radius: 8px;
     border: 1px solid #ccc;
+    margin-top: 5px;
+    transition: 0.2s;
 }
 
-button.btn {
-    border: none;
-    cursor: pointer;
+form input:focus,
+form select:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 180, 216, 0.3);
+    border-color: #00b4d8;
 }
 
-/* --- FOOTER --- */
+form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+
 footer {
-    background: #0077cc;
-    color: white;
+    background: #0077b6;
+    color: rgb(255, 255, 255);
     text-align: center;
-    padding: 15px 0;
-    margin-top: 50px;
+    padding: 15px 10px;
     font-size: 15px;
 }
 
-/* --- RESPONSIVE --- */
 @media (max-width: 768px) {
     .nav-container {
     flex-direction: column;
 }
 
     nav a {
-    margin: 10px 5px;
+        display: block;
+    margin: 8px 0;
 }
 
 .hero h2 {
